@@ -24,7 +24,8 @@
 |---|---|---|
 | `DajuSetup_Daju_1.exe` | 241 MB | **普通版**：内置浏览器内核，装完即可离线使用 |
 | `DajuSetup_Net_Daju_1.exe` | 0.32 MB | **联网版**：小引导器，双击后自动拉上面那个完整包并安装 |
-| `DajuSetupT_v9.0_build29.9T.exe` | 4.0 MB | T 精简版：去浏览器 / AI / 保险箱，只留桌宠本体，用系统自带的 WebView2（没有就不给浏览器） |
+| `DajuSetup_Lite_Daju_1.exe` | 4.8 MB | **轻量版**：不带内核，用系统自带的 WebView2（没有就不给浏览器） |
+| `DajuSetupT_DajuT_1.exe` | 4.0 MB | **T 精简版**：去浏览器 / AI / 保险箱，只留桌宠本体 |
 | `Daju.exe` | 4.0 MB | 单文件免安装版，适合先尝一口 |
 | `SHA256SUMS.txt` | — | 上面几个文件的校验值 |
 
@@ -41,8 +42,9 @@ certutil -hashfile DajuSetup_Daju_1.exe SHA256
 ```
 D544864B69BBBFF0EA7B1D10EF7AB00333C872D412B986132D6C9404F827A528  DajuSetup_Daju_1.exe
 304010EE6AE5B588CE3582AC030B33726F6E4624740A9A6D173034A015959604  DajuSetup_Net_Daju_1.exe
-5C49CCF1140A2FF50DF17D800E7C30658B3DFD69A4D0F294B7BBE51EACD3675A  DajuSetupT_v9.0_build29.9T.exe
-7BF303784232D027B38BC0E20C86E645797BFB9725F6922BBF7DD110F92CF9FE  Daju.exe
+508891A63256E203F7E45D8DE54F13613D387BB489858DAFDC8BE6F10010FA82  DajuSetup_Lite_Daju_1.exe
+441127C26EF3F8D8F0298240AA7759E93A1D4ED84A376F9377B6FD3A8CB75172  DajuSetupT_DajuT_1.exe
+7AB44115A9C1CA15545B599CF92D6BC64EECE8D886383BBEE11CD237956E8F5A  Daju.exe
 ```
 
 ## 许可
@@ -61,7 +63,7 @@ D544864B69BBBFF0EA7B1D10EF7AB00333C872D412B986132D6C9404F827A528  DajuSetup_Daju
 | 主线版 | 完整功能 | 桌宠本体 + 内置浏览器 + AI 对话 + 邮箱 + 密码保险箱 |
 | T 精简版 | 精简稳定 | 只保留桌宠本体，去掉浏览器 / AI / 保险箱 |
 
-当前版本号：`Daju_1`（内部代号 build30 · 261129-1，主线）。Build 号只在源码和日志里，不对外显示。
+当前版本号：`Daju_1`（主线）/ `DajuT_1`（T 精简版）。Build 30 是第一个用 `Daju_N` 口径的版本，属大版本，N 从 1 起；Build 号只在源码和日志里，不对外显示。
 
 ## 这一版更新（2026-11-29）
 
@@ -75,5 +77,7 @@ D544864B69BBBFF0EA7B1D10EF7AB00333C872D412B986132D6C9404F827A528  DajuSetup_Daju
 大橘是一个桌面宠物：会走动、坐下、被摸会开心，饿了会提醒，困了会睡。功能都跑在本机，不上传你的便签、剪贴板历史和邮件。
 
 > 旧版 9.0 build29.9 的两个资产仍在同一个 Release 里保留，需要回退时可直接取用。
+
+
 
 
