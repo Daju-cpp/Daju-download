@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "Daju_1",
+  "build": 30,
+  "seq": "261129-1",
+  "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
+  "exe_sha256": "04ebdfce139cffa92bea7ac4c85db179adfadddad5bc60c71665c877b0e478e4",
+  "exe_size": 4196352,
+  "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
+  "notes": "",
+  "updated": "2026-11-30 13:53"
+}
