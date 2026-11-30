@@ -1,12 +1,11 @@
 {
-  "schema": 1,
   "name": "Daju_1",
+  "updated": "2026-11-30 15:02",
+  "schema": 1,
   "build": 30,
   "seq": "261129-1",
-  "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
-  "exe_sha256": "bb82cd2233544827af313a94203fe8ac28f39a18b7dba136a2ab7fbeb56f4c29",
-  "exe_size": 4203008,
-  "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
-  "notes": "在线更新首版：检查更新（GitHub raw → ghfast 镜像）、4MB 增量下载、SHA256 校验、退出后 bat 替换且保留 Daju.old.exe 回滚",
-  "updated": "2026-11-30 14:22"
+  "notes": "在线更新首版：应用内检查/下载/替换，SHA256 校验与失败回滚；下载重入保护、进度提示、复用已下载文件",
+  "exe_size": 4204544,
+  "exe_sha256": "0d0bf4400cf04904bcb088aface973176100bc9155cf5543b4d45e810a292e0f",
+  "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest"
 }
