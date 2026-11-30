@@ -1,12 +1,12 @@
 {
-  "exe_sha256": "746a5ae11510ef19e97515751f32a58374d307d4548d31f6a5c48a747f92a1e9",
-  "exe_size": 4218368,
-  "updated": "2026-11-30 16:58",
-  "name": "Daju_1",
-  "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
-  "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
   "schema": 1,
-  "notes": "在线更新：检查/下载/替换+SHA256校验+失败回滚；失败会留标记并在下次启动提示；下载重入保护、进度提示、复用已下载；崩溃守护（最多3层）；首启三屏引导（可再看一次）；系统与安全卡：检查更新/新手引导/导出备份/导入数据；同 build 新 seq 可检出；稳定后自动清理 Daju.old.exe",
+  "name": "Daju_1",
+  "build": 30,
   "seq": "261129-1",
-  "build": 30
+  "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
+  "exe_sha256": "8d6ed0cbd589c766f933ef9ce6dda5fb663ab50a2a3c5871741f70bf246c3bcc",
+  "exe_size": 4218880,
+  "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
+  "notes": "在线更新：检查/下载/替换+SHA256校验+失败回滚；失败留标记并在下次启动提示；下载重入/进度/复用已下载；崩溃守护最多3层；首启三屏引导（可再看一次）；系统与安全卡：检查更新/新手引导/导出备份/导入数据；同 build 新 seq 可检出（检查与自检同一判断函数）；稳定后清理 Daju.old.exe",
+  "updated": "2026-11-30 17:06"
 }
