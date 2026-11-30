@@ -1,12 +1,12 @@
 {
-  "build": 30,
-  "name": "Daju_1",
-  "exe_sha256": "ada10a419368d4a17132a32596cc068840439ed0cd74eb997f58347465066db7",
-  "updated": "2026-11-30 15:58",
-  "notes": "在线更新首版：检查/下载/替换+SHA256校验+失败回滚；下载重入保护、进度提示、复用已下载；崩溃守护（异常退出自动重启，最多3层）；首启三屏引导（大面板可再看一次）；系统与安全卡：检查更新/新手引导/导出备份/导入数据",
   "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
+  "exe_sha256": "ec0d5dd5c2dc30d2f9072000bcfb7e9e3856bb4b9596bbe20dad84d70eed24b8",
+  "updated": "2026-11-30 16:15",
+  "schema": 1,
+  "build": 30,
+  "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
   "exe_size": 4215808,
   "seq": "261129-1",
-  "schema": 1,
-  "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe"
+  "notes": "在线更新首版：检查/下载/替换+SHA256校验+失败回滚；下载重入保护、进度提示、复用已下载；崩溃守护（异常退出自动重启，最多3层）；首启三屏引导（大面板可再看一次）；系统与安全卡：检查更新/新手引导/导出备份/导入数据；新版稳定后自动清理 Daju.old.exe",
+  "name": "Daju_1"
 }
