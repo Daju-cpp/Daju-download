@@ -1,12 +1,14 @@
 {
   "schema": 1,
   "name": "Daju_1",
-  "build": 30,
+  "build": 31,
   "seq": "261130-2",
   "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
   "exe_sha256": "b419b9a551a88fbeabda84da254a554f1deb6948241217dd9cb8120df641c812",
   "exe_size": 4225024,
   "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
   "notes": "内部更新号 261130-2（build 30 不变，对外仍 Daju_1）：更新装好后首次启动会气泡提示已更新到哪个版本；自动检查加 1 小时节流，避免把 GitHub 匿名额度打光；新增「远端 sha 等于自身 exe 就算已最新」判断，为跨版本搭桥兜底；--upd-test 与界面共用同一套判断并多输出 local_seq、remote_sha_is_self。",
-  "updated": "2026-12-01 07:45"
+  "updated": "2026-12-01 07:52",
+  "bridge": true,
+  "bridge_note": "build=31 是桥值，仅用于把只比 build 的旧客户端拉上来；实际二进制是 build 30 / seq 261130-2。新客户端读到 build 变大但 exe_sha256 与自己相同，会按已是最新处理，不会反复下载。"
 }
