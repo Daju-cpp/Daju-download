@@ -7,5 +7,6 @@
   "notes": "在线更新首版：应用内检查/下载/替换，SHA256 校验与失败回滚；下载重入保护、进度提示、复用已下载文件",
   "exe_size": 4204544,
   "exe_sha256": "0d0bf4400cf04904bcb088aface973176100bc9155cf5543b4d45e810a292e0f",
-  "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest"
+  "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
+  "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe"
 }
