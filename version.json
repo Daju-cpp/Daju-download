@@ -2,11 +2,11 @@
   "schema": 1,
   "name": "Daju_1",
   "build": 30,
-  "seq": "261129-1",
+  "seq": "261130-1",
   "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
-  "exe_sha256": "2e1e47bf01d78d11336b06e8dc9d02d4cb3bb978122dfd6c2117f527a4295d52",
-  "exe_size": 4218880,
+  "exe_sha256": "2237b922753bc73471e66af2f552b9f228e7275e13c519419807e1118921e966",
+  "exe_size": 4219392,
   "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
-  "notes": "在线更新：检查/下载/替换+SHA256校验+失败回滚；失败留标记并在下次启动提示；下载重入/进度/复用已下载；启动 40 秒查一次 + 每 6 小时静默复查；崩溃守护最多3层；首启三屏引导（可再看一次）；系统与安全卡：检查更新/新手引导/导出备份/导入数据；同 build 新 seq 可检出（检查与自检共用 UpdSeqNewer）；稳定后清理 Daju.old.exe",
-  "updated": "2026-11-30 17:27"
+  "notes": "内部更新号 261130-1（build 30 不变，对外仍 Daju_1）：在线更新检查/下载/替换+SHA256校验+失败回滚；启动 40 秒查一次 + 每 6 小时静默复查；崩溃守护最多3层；首启三屏引导（可再看一次）；系统与安全卡：检查更新/新手引导/导出备份/导入数据；自检入口在有实例运行时给出明确 skip 提示",
+  "updated": "2026-11-30 18:50"
 }
