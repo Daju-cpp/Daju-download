@@ -2,11 +2,11 @@
   "schema": 1,
   "name": "Daju_1",
   "build": 30,
-  "seq": "261130-1",
+  "seq": "261130-2",
   "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
-  "exe_sha256": "2237b922753bc73471e66af2f552b9f228e7275e13c519419807e1118921e966",
-  "exe_size": 4219392,
+  "exe_sha256": "b419b9a551a88fbeabda84da254a554f1deb6948241217dd9cb8120df641c812",
+  "exe_size": 4225024,
   "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
-  "notes": "内部更新号 261130-1（build 30 不变，对外仍 Daju_1）：在线更新检查/下载/替换+SHA256校验+失败回滚；启动 40 秒查一次 + 每 6 小时静默复查；崩溃守护最多3层；首启三屏引导（可再看一次）；系统与安全卡：检查更新/新手引导/导出备份/导入数据；自检入口在有实例运行时给出明确 skip 提示",
-  "updated": "2026-11-30 18:50"
+  "notes": "内部更新号 261130-2（build 30 不变，对外仍 Daju_1）：更新装好后首次启动会气泡提示已更新到哪个版本；自动检查加 1 小时节流，避免把 GitHub 匿名额度打光；新增「远端 sha 等于自身 exe 就算已最新」判断，为跨版本搭桥兜底；--upd-test 与界面共用同一套判断并多输出 local_seq、remote_sha_is_self。",
+  "updated": "2026-12-01 07:45"
 }
