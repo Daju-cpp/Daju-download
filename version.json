@@ -2,11 +2,11 @@
   "schema": 1,
   "name": "Daju_1",
   "build": 30,
-  "seq": "261130-3",
+  "seq": "261202-1",
   "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
-  "exe_sha256": "cb30687ef0c21be683ff8533500125ed61c83a98561ba153a9ccc029c12ba9e9",
+  "exe_sha256": "09448450f868843b77c36159b6ccb71e125e3877cecd8545b02e03186e7f4c3c",
   "exe_size": 4233216,
   "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
-  "notes": "稳定性加固：工作线程气泡改为消息投递；全局鼠标钩子换成 WinEvent 菜单事件钩子（并与 UnhookWinEvent 配对）；更新元数据改为堆快照随消息传递；回收站路径长度越界改为 wcsncpy_s 截断；下载进度改 Interlocked；新增 --leak-test 资源曲线自检。",
-  "updated": "2026-12-02 14:31"
+  "notes": "稳定加固收尾：气泡跨线程投递、鼠标钩子换 WinEvent、更新元数据快照、wcsncpy_s 截断；更新号按当天日期改为 261202-1，build 30 与对外 Daju_1 不变",
+  "updated": "2026-12-02 18:32"
 }
