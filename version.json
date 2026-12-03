@@ -2,11 +2,11 @@
   "schema": 1,
   "name": "Daju_1",
   "build": 30,
-  "seq": "261202-1",
+  "seq": "261203-1",
   "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
-  "exe_sha256": "09448450f868843b77c36159b6ccb71e125e3877cecd8545b02e03186e7f4c3c",
-  "exe_size": 4233216,
+  "exe_sha256": "c185a730cb777c2df0ec826589ecf80a8af9c4cfa8033fcc550146ccc4b07678",
+  "exe_size": 4234752,
   "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
-  "notes": "稳定加固收尾：气泡跨线程投递、鼠标钩子换 WinEvent、更新元数据快照、wcsncpy_s 截断；更新号按当天日期改为 261202-1，build 30 与对外 Daju_1 不变",
-  "updated": "2026-12-02 18:32"
+  "notes": "Daju_1 build30 261203-1：修地址栏拼接/日志并发/消息落穿，更新检查 14s->3s，下载 SHA 校验失败自动换镜像",
+  "updated": "2026-12-03 18:35"
 }
