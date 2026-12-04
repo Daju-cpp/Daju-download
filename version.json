@@ -2,11 +2,11 @@
   "schema": 1,
   "name": "Daju_1",
   "build": 30,
-  "seq": "261203-1",
+  "seq": "261204-1",
   "exe_url": "https://github.com/Daju-cpp/Daju-download/releases/latest/download/Daju.exe",
-  "exe_sha256": "c185a730cb777c2df0ec826589ecf80a8af9c4cfa8033fcc550146ccc4b07678",
-  "exe_size": 4234752,
+  "exe_sha256": "4f430169a124c1c8e84629bb66fa87d79fa3e5b9ebd1ab5bb6e4dacfc9dc704f",
+  "exe_size": 4261376,
   "full_url": "https://github.com/Daju-cpp/Daju-download/releases/latest",
-  "notes": "Daju_1 build30 261203-1：修地址栏拼接/日志并发/消息落穿，更新检查 14s->3s，下载 SHA 校验失败自动换镜像",
-  "updated": "2026-12-03 18:35"
+  "notes": "Daju_1 build30 261204-1：情景模式切档就地重绘（不再整页重载/丢滚动位置），设置页暗色可撤销，DWM 边框随档；暗色 CSS 改为单一来源",
+  "updated": "2026-12-04 14:12"
 }
